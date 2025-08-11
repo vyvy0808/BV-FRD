@@ -8,7 +8,7 @@ This CSV file is part of a research project examining how YouTube video content 
 
 Rather than being raw machine output, key parts of this dataset have been refined by human editors. In particular, **LLM_Refined_Transcript** (Column 3), **VI_Description** (Column 4), and **LLM_Refined_Translation** (Column 6) were reviewed to ensure the text reads naturally while staying true to the original meaning.  
 
-With its combination of AI efficiency and human precision, this dataset holds potential for applications such as multilingual content analysis, media monitoring, cross-cultural communication studies, and AI model evaluation.  
+In this study, we construct a bilingual dataset in the food review domain, sourced from YouTube Shorts videos. By integrating the efficiency of AI-driven processing with human linguistic refinement, the dataset offers substantial potential for research applications — including multilingual content analysis, media monitoring, cross-cultural communication studies, and AI model evaluation.
 
 ## Column Descriptions  
 
